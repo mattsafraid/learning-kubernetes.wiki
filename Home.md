@@ -4,6 +4,9 @@ Welcome to the learning-kubernetes wiki!
 ### The Certified Kubernetes Administrator (CKA) program
 https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/ 
 
+### Kubernetes Tasks
+https://kubernetes.io/docs/tasks/
+
 ### Exam Preparation Checklist
 https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/exam-preparation-checklist
 
