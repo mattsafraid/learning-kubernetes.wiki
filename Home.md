@@ -34,7 +34,7 @@ ik8s | 1 master, 1 base node | loopback | k8s cluster − missing workernode
   * `curl` and `wget` for testing web services
   * `man` and man pages for further documentation
   * `openssl` 
-  * `grep`
+  * `grep` [GNU Grep 3.8](https://www.gnu.org/software/grep/manual/grep.html)
 
 * The CKA & CKAD environments are currently running etcd v3.5.
 * The CKA environment is currently running Kubernetes v1.26.
