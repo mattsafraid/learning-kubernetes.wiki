@@ -30,6 +30,8 @@ ik8s | 1 master, 1 base node | loopback | k8s cluster − missing workernode
   * `tmux` for terminal multiplexing
   * `curl` and `wget` for testing web services
   * `man` and man pages for further documentation
+  * `openssl` 
+  * `grep`
 
 * The CKA & CKAD environments are currently running etcd v3.5.
 * The CKA environment is currently running Kubernetes v1.26.
@@ -42,3 +44,7 @@ https://www.youtube.com/watch?v=X48VuDVv0do
 
 ### O'Reilly Certification Guide: Certified Kubernetes Administrator (CKA)
 https://learning.oreilly.com/certifications/guides/Certified-Kubernetes-Administrator-(CKA)/0636920820789/
+
+
+`alias k=kubectl`
+`export do="-o yaml --dry-run=client"`
