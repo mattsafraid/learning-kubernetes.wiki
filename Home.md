@@ -46,5 +46,5 @@ https://www.youtube.com/watch?v=X48VuDVv0do
 https://learning.oreilly.com/certifications/guides/Certified-Kubernetes-Administrator-(CKA)/0636920820789/
 
 
-`alias k=kubectl`
+`alias k=kubectl`\
 `export do="-o yaml --dry-run=client"`
