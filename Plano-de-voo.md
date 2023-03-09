@@ -14,7 +14,10 @@ Objetivo final: Stack funcional na OCI com CICD e CMS.
  * https://stacktoheap.com/blog/2016/01/01/s3-backed-docker-registry-on-kubernetes/
  * https://icicimov.github.io/blog/docker/Docker-Private-Registry-with-S3-backend-on-AWS/
 
-### Step 5: CMS - Oracle DB Backend 
+### Step 5: CICD 
+ * https://github.com/jenkinsci/kubernetes-plugin ? 
+
+### Step 6: CMS - Oracle DB Backend 
  * https://github.com/apache/roller/blob/roller-6.0.x/docs/roller-install-guide.adoc
 
 ***
