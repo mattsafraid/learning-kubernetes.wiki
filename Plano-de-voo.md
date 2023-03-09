@@ -24,3 +24,4 @@ Objetivo final: Stack funcional na OCI com CICD e CMS.
 
 **References**: 
  * https://www.redhat.com/rhdc/managed-files/cm-oreilly-kubernetes-patterns-ebook-f19824-201910-en_1.pdf
+ * https://faun.pub/free-ha-multi-architecture-kubernetes-cluster-from-oracle-c66b8ce7cc37
